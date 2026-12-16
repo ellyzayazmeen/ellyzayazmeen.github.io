@@ -1,44 +1,571 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My E-Portfolio | SCST1133</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">SCST1133</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#journey">Learning Journey</a></li>
+            <li><a href="#work">My Work</a></li>
+            <li><a href="#reflection">Reflection</a></li>
+            <li><a href="#summary">Summary</a></li>
+            <li><a href="#sources">Sources</a></li>
+        </ul>
     </nav>
-  </header>
 
-  <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
+
+    <!-- HOME / PROFESSIONAL PROFILE -->
+    <header id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-heading">
+                DATA ENGINEERING ECOSYSTEM
+            </p>
+
+            <h1>Hello, I'm <span>Your Name</span></h1>
+
+            <h2>Computing Student | Aspiring Data Engineer</h2>
+
+            <p>
+                Welcome to my SCST1133 E-Portfolio.
+                This website documents my learning journey,
+                projects, activities and reflections throughout
+                the Data Engineering Ecosystem course.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#work" class="btn">Explore My Work</a>
+                <a href="YOUR_GITHUB_PROFILE_URL"
+                   class="btn-outline" target="_blank">
+                    GitHub Profile
+                </a>
+            </div>
+
+        </div>
+
+        <div class="profile-image">
+            <img src="images/profile.jpg"
+                 alt="My profile picture">
+        </div>
+
+    </header>
+
+
+    <!-- PROFESSIONAL PROFILE -->
+    <section class="section" id="profile">
+
+        <div class="section-heading">
+            <p class="small-heading">GET TO KNOW ME</p>
+            <h2>Professional Profile</h2>
+        </div>
+
+        <div class="profile-card">
+
+            <div class="profile-details">
+
+                <h3>About Me</h3>
+
+                <p>
+                    My name is Your Name. I am currently pursuing
+                    a degree in [Your Programme] at Universiti
+                    Teknologi Malaysia (UTM).
+
+                    I am interested in computing, technology
+                    and data engineering. Through this course,
+                    I aim to develop my knowledge of data
+                    management, data processing and engineering
+                    technologies.
+                </p>
+
+                <h3>Education</h3>
+
+                <p>
+                    <strong>University:</strong>
+                    Universiti Teknologi Malaysia
+                </p>
+
+                <p>
+                    <strong>Programme:</strong>
+                    Your Programme
+                </p>
+
+                <p>
+                    <strong>Course:</strong>
+                    SCST1133 - Data Engineering Ecosystem
+                </p>
+
+            </div>
+
+            <div class="skills">
+
+                <h3>Skills & Interests</h3>
+
+                <div class="skill-tags">
+                    <span>HTML</span>
+                    <span>Python</span>
+                    <span>Data Engineering</span>
+                    <span>Problem Solving</span>
+                    <span>Teamwork</span>
+                    <span>Critical Thinking</span>
+                </div>
+
+            </div>
+
+        </div>
+
     </section>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
+
+    <!-- LEARNING JOURNEY -->
+    <section class="section light-section" id="journey">
+
+        <div class="section-heading">
+            <p class="small-heading">MY PROGRESS</p>
+            <h2>Learning Journey</h2>
+
+            <p>
+                Throughout SCST1133, I explored different
+                concepts and technologies related to
+                computing and data engineering.
+            </p>
+        </div>
+
+        <div class="journey-grid">
+
+            <div class="journey-card">
+                <span>01</span>
+                <h3>Computing Foundations</h3>
+                <p>
+                    Understanding information technology,
+                    computer systems and digital tools.
+                </p>
+            </div>
+
+            <div class="journey-card">
+                <span>02</span>
+                <h3>Data Landscape</h3>
+                <p>
+                    Exploring data concepts, data types,
+                    databases and the data landscape.
+                </p>
+            </div>
+
+            <div class="journey-card">
+                <span>03</span>
+                <h3>Data Engineering Ecosystem</h3>
+                <p>
+                    Learning about data engineering roles,
+                    technologies and industry collaboration.
+                </p>
+            </div>
+
+            <div class="journey-card">
+                <span>04</span>
+                <h3>Data Engineering Lifecycle</h3>
+                <p>
+                    Understanding data generation, storage,
+                    ingestion, transformation and other
+                    lifecycle processes.
+                </p>
+            </div>
+
+            <div class="journey-card">
+                <span>05</span>
+                <h3>Data Management & Ethics</h3>
+                <p>
+                    Exploring data governance, security,
+                    privacy and responsible data practices.
+                </p>
+            </div>
+
+            <div class="journey-card">
+                <span>06</span>
+                <h3>Innovation & Design Thinking</h3>
+                <p>
+                    Applying creative thinking and problem
+                    solving to develop useful solutions.
+                </p>
+            </div>
+
+        </div>
+
     </section>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
-    </section>
-  </main>
 
-  <footer><p>© 2026 Your Name</p></footer>
+    <!-- SELECTED WORK -->
+    <section class="section" id="work">
+
+        <div class="section-heading">
+            <p class="small-heading">MY COURSEWORK</p>
+            <h2>Selected Work & Evidence</h2>
+
+            <p>
+                A collection of my projects, assignments
+                and learning activities completed throughout
+                SCST1133.
+            </p>
+        </div>
+
+        <div class="work-grid">
+
+            <!-- WORK 1 -->
+            <article class="work-card">
+
+                <img src="images/figma-project.png"
+                     alt="Design Thinking and Figma project">
+
+                <div class="work-content">
+
+                    <span class="category">PROJECT</span>
+
+                    <h3>Design Thinking & Figma</h3>
+
+                    <p>
+                        An activity involving problem
+                        identification, idea development
+                        and prototype design using Figma.
+                    </p>
+
+                    <a href="YOUR_FIGMA_LINK"
+                       target="_blank">
+                        View Project →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- WORK 2 -->
+            <article class="work-card">
+
+                <img src="images/industry-talk.jpg"
+                     alt="Industry talk activity">
+
+                <div class="work-content">
+
+                    <span class="category">INDUSTRY ACTIVITY</span>
+
+                    <h3>Industry Talk</h3>
+
+                    <p>
+                        Notes, key takeaways and knowledge
+                        gained from industry professionals
+                        and their experiences.
+                    </p>
+
+                    <a href="artifacts/industry-talk.pdf"
+                       target="_blank">
+                        View Evidence →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- WORK 3 -->
+            <article class="work-card">
+
+                <img src="images/industry-visit.jpg"
+                     alt="Industry visit activity">
+
+                <div class="work-content">
+
+                    <span class="category">INDUSTRY ACTIVITY</span>
+
+                    <h3>Industry Visit</h3>
+
+                    <p>
+                        Observations and professional
+                        knowledge gained through an
+                        industry visit.
+                    </p>
+
+                    <a href="YOUR_VISIT_REPORT_LINK"
+                       target="_blank">
+                        View Evidence →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- WORK 4 -->
+            <article class="work-card">
+
+                <img src="images/lifecycle.png"
+                     alt="Data engineering lifecycle">
+
+                <div class="work-content">
+
+                    <span class="category">VIDEO PRESENTATION</span>
+
+                    <h3>Data Engineering Lifecycle</h3>
+
+                    <p>
+                        An explanation of the data
+                        engineering lifecycle and the
+                        processes involved in handling data.
+                    </p>
+
+                    <a href="YOUR_VIDEO_LINK"
+                       target="_blank">
+                        Watch Video →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- WORK 5 -->
+            <article class="work-card">
+
+                <img src="images/data-acquisition.png"
+                     alt="Data acquisition activity">
+
+                <div class="work-content">
+
+                    <span class="category">COURSE ACTIVITY</span>
+
+                    <h3>Data Acquisition</h3>
+
+                    <p>
+                        Exploring data collection methods,
+                        sources, tools and data quality
+                        considerations.
+                    </p>
+
+                    <a href="YOUR_DATA_ACQUISITION_LINK"
+                       target="_blank">
+                        View Evidence →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- WORK 6 -->
+            <article class="work-card">
+
+                <img src="images/other-work.png"
+                     alt="Other course activities">
+
+                <div class="work-content">
+
+                    <span class="category">OTHER ACTIVITIES</span>
+
+                    <h3>Other Selected Activities</h3>
+
+                    <p>
+                        Additional presentations,
+                        assignments and learning activities
+                        related to SCST1133.
+                    </p>
+
+                    <a href="YOUR_OTHER_WORK_LINK"
+                       target="_blank">
+                        View Evidence →
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- REFLECTION -->
+    <section class="section light-section" id="reflection">
+
+        <div class="section-heading">
+            <p class="small-heading">THINKING BACK</p>
+            <h2>Reflection on My Learning</h2>
+
+            <p>
+                Reflecting on my experiences helps me
+                understand what I have learned, the
+                challenges I faced and how I can improve.
+            </p>
+        </div>
+
+        <div class="reflection-container">
+
+            <div class="reflection-card">
+                <h3>01. What I Learned</h3>
+                <p>
+                    Explain the knowledge and skills you
+                    gained from your selected coursework
+                    and activities.
+                </p>
+            </div>
+
+            <div class="reflection-card">
+                <h3>02. Challenges & Decisions</h3>
+                <p>
+                    Describe a challenge you encountered,
+                    the decisions you made and how you
+                    addressed the situation.
+                </p>
+            </div>
+
+            <div class="reflection-card">
+                <h3>03. Connection to CLOs</h3>
+                <p>
+                    Explain how your work demonstrates
+                    CLO1, CLO2 or CLO3 through your
+                    learning and application.
+                </p>
+            </div>
+
+            <div class="reflection-card">
+                <h3>04. Future Improvements</h3>
+                <p>
+                    Identify what you would improve
+                    and what additional knowledge
+                    or skills you want to develop.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="reflection-note">
+            Note: Include an individual reflection for
+            every major artifact, not only a general
+            reflection for the entire course.
+        </p>
+
+    </section>
+
+
+    <!-- COURSE SUMMARY -->
+    <section class="section" id="summary">
+
+        <div class="section-heading">
+            <p class="small-heading">MY ACHIEVEMENTS</p>
+            <h2>Course Learning Summary</h2>
+        </div>
+
+        <div class="summary-content">
+
+            <p>
+                Through SCST1133, I have developed a better
+                understanding of computing concepts and
+                the data engineering ecosystem.
+
+                I have learned how data is collected,
+                stored, processed and managed throughout
+                the data engineering lifecycle.
+
+                In addition, the course has helped me
+                improve my problem-solving, critical
+                thinking, teamwork and technical skills.
+
+                Moving forward, I aim to further develop
+                my knowledge of data engineering tools
+                and technologies and gain more practical
+                experience in handling real-world data.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOURCES AND ACKNOWLEDGEMENTS -->
+    <section class="section light-section" id="sources">
+
+        <div class="section-heading">
+            <p class="small-heading">CREDITS & REFERENCES</p>
+            <h2>Sources & Acknowledgements</h2>
+        </div>
+
+        <div class="sources-content">
+
+            <h3>References</h3>
+
+            <ul>
+                <li>
+                    SCST1133 - Data Engineering Ecosystem
+                    course materials.
+                </li>
+
+                <li>
+                    Additional research papers and
+                    learning resources used in coursework.
+                </li>
+
+                <li>
+                    External websites, images and other
+                    materials used in this portfolio.
+                </li>
+            </ul>
+
+            <h3>Acknowledgements</h3>
+
+            <p>
+                I would like to acknowledge my lecturer,
+                classmates and everyone who contributed
+                to my learning experience throughout
+                this course.
+            </p>
+
+            <h3>Digital Tools & AI Acknowledgement</h3>
+
+            <p>
+                List the digital tools and AI tools used
+                in preparing your coursework and portfolio.
+                Explain how they supported your work,
+                following the course instructions.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>My SCST1133 E-Portfolio</h3>
+
+        <p>
+            Data Engineering Ecosystem
+            <br>
+            Faculty of Computing
+            <br>
+            Universiti Teknologi Malaysia
+        </p>
+
+        <div class="footer-links">
+            <a href="YOUR_GITHUB_PROFILE_URL"
+               target="_blank">GitHub</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Your Name. All Rights Reserved.
+        </p>
+
+    </footer>
+
 </body>
 </html>
