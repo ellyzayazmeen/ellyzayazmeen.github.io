@@ -108,33 +108,30 @@ a{color:inherit;text-decoration:none}button{font:inherit}
 }
 
 
-/* STICKY NAVIGATION — only the navigation menu stays visible while scrolling */
-.top-navigation{
-  position:fixed;
-  top:20px;
-  left:50%;
-  right:auto;
-  transform:translateX(-50%);
-  z-index:1000;
+/* FIX: Keep only the navigation menu fixed to the viewport while scrolling */
+.site-header .top-navigation {
+  position: fixed !important;
+  top: 20px !important;
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+  z-index: 9999 !important;
 }
 
-/* Keep the menu positioned neatly on tablet and mobile screens */
-@media(max-width:900px){
-  .top-navigation{
-    position:fixed;
-    top:12px;
-    left:auto;
-    right:3%;
-    transform:none;
+@media (max-width: 900px) {
+  .site-header .top-navigation {
+    top: 12px !important;
+    left: auto !important;
+    right: 3% !important;
+    transform: none !important;
   }
 }
 
-@media(max-width:640px){
-  .top-navigation{
-    position:fixed;
-    top:12px;
-    left:auto;
-    right:4%;
-    transform:none;
+@media (max-width: 640px) {
+  .site-header .top-navigation {
+    top: 12px !important;
+    left: auto !important;
+    right: 4% !important;
+    transform: none !important;
   }
 }
