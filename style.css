@@ -28,7 +28,7 @@ a{color:inherit;text-decoration:none}button{font:inherit}
 .hero-rule{width:100%;height:3px;margin:13px 0 11px;background:#ffeee3e6}
 .tagline{margin:0;color:#fff0e3;font-family:var(--display);font-size:clamp(15px,1.8vw,24px);font-weight:600;line-height:1.3;white-space:nowrap}
 .hero-actions{display:flex;flex-wrap:wrap;gap:20px;margin-top:18px}
-.hero-button{min-width:150px;padding:9px 24px 10px;border-radius:30px;color:#7b2939;background:linear-gradient(#fff0e2,#e8cdbd);box-shadow:0 5px 13px #1e000822;font-family:var(--display);font-size:30px;font-weight:700;text-align:center;transition:transform .22s,box-shadow .22s}
+.hero-button{min-width:135px;padding:8px 20px 9px;border-radius:30px;color:#7b2939;background:linear-gradient(#fff0e2,#e8cdbd);box-shadow:0 5px 13px #1e000822;font-family:var(--display);font-size:26px;font-weight:700;text-align:center;transition:transform .22s,box-shadow .22s}
 .hero-button:hover{transform:translateY(-3px);box-shadow:0 9px 18px #1400083b;background:#fff7ef}
 .portrait-area{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 4px 0 0}
 .portrait-stack{position:relative;width:clamp(220px,25vw,310px);aspect-ratio:.77;padding:0;border:0;background:transparent;cursor:pointer;isolation:isolate}
@@ -87,7 +87,7 @@ a{color:inherit;text-decoration:none}button{font:inherit}
 .portrait-area{padding:0}.portrait-stack{width:min(48vw,205px)}.portrait-hint{display:none}
 .welcome{width:100%;min-width:0;margin:0 auto 12px;font-size:17px}.hero h1{text-align:center;font-size:clamp(39px,9vw,58px);line-height:.99}
 .hero-rule{margin:11px 0}.tagline{text-align:center;font-size:15px}
-.hero-actions{justify-content:center;gap:12px}.hero-button{min-width:125px;padding:9px 17px;font-size:20px}
+.hero-actions{justify-content:center;gap:12px}.hero-button{min-width:115px;padding:8px 14px;font-size:18px}
 .content-section{padding:62px 6%}.profile-panel{grid-template-columns:1fr;padding:25px}
 .skills-panel{border-left:0;border-top:1px solid #ffebdc40;padding:22px 0 0}
 .journey-grid,.work-grid,.reflection-grid{grid-template-columns:1fr}
