@@ -28,7 +28,7 @@ a{color:inherit;text-decoration:none}button{font:inherit}
 .hero-rule{width:100%;height:3px;margin:13px 0 11px;background:#ffeee3e6}
 .tagline{margin:0;color:#fff0e3;font-family:var(--display);font-size:clamp(15px,1.8vw,24px);font-weight:600;line-height:1.3;white-space:nowrap}
 .hero-actions{display:flex;flex-wrap:wrap;gap:20px;margin-top:18px}
-.hero-button{min-width:150px;padding:9px 24px 10px;border-radius:30px;color:#7b2939;background:linear-gradient(#fff0e2,#e8cdbd);box-shadow:0 5px 13px #1e000822;font-family:var(--display);font-size:24px;font-weight:700;text-align:center;transition:transform .22s,box-shadow .22s}
+.hero-button{min-width:150px;padding:9px 24px 10px;border-radius:30px;color:#7b2939;background:linear-gradient(#fff0e2,#e8cdbd);box-shadow:0 5px 13px #1e000822;font-family:var(--display);font-size:30px;font-weight:700;text-align:center;transition:transform .22s,box-shadow .22s}
 .hero-button:hover{transform:translateY(-3px);box-shadow:0 9px 18px #1400083b;background:#fff7ef}
 .portrait-area{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 4px 0 0}
 .portrait-stack{position:relative;width:clamp(220px,25vw,310px);aspect-ratio:.77;padding:0;border:0;background:transparent;cursor:pointer;isolation:isolate}
